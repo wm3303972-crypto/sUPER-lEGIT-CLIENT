@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "nxy_addons",
+  "version": "1.0.0",
+  "name": "NXY Addons",
+  "description": "Auto Farm und Crystal-Makro als Erweiterung für den NXY Client.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.nxy.addons.NXYAddons"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
